@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finding Yourself</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <h1>About You</h1>
+
+        <img width="300" src="img.jpg" alt="Mountains">
+
+        <form>
+
+            <div>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name">
+            </div>
+
+            <div>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </div>
+
+            <div>
+                <h1>select your personality</h1>
+                <select name="type">
+                    <option value="introvert">Introvert</option>
+                    <option value="extrovert">Extrovert</option>
+                    <option value="ambivert">Ambivert</option>
+                </select>
+            </div>
+
+            <br>
+
+            <label for="thoughts">Describe yourself</label>
+
+            <br>
+
+            <textarea id="thoughts" name="thoughts"
+                rows="10" cols="40"
+                placeholder="Write something about yourself..."></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </main>
+
+    <div id="about">
+        <span>We are here to help and ease your mind.</span>
+    </div>
+
+    <footer style="text-align: center;">
+        All rights reserved | Aryan &copy;
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
